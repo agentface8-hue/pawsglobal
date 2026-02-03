@@ -1,0 +1,16 @@
+{
+  "extends": "@pawsglobal/typescript-config/react-native.json",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@pawsglobal/types": ["../../packages/types/src"],
+      "@pawsglobal/api-client": ["../../packages/api-client/src"],
+      "@pawsglobal/geo-utils": ["../../packages/geo-utils/src"],
+      "@pawsglobal/validators": ["../../packages/validators/src"]
+    },
+    "baseUrl": "."
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"],
+  "exclude": ["node_modules"]
+}

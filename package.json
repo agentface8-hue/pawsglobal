@@ -1,0 +1,33 @@
+{
+  "name": "pawsglobal",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/config/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean && rm -rf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "mobile": "pnpm --filter @pawsglobal/mobile",
+    "api": "pnpm --filter @pawsglobal/api",
+    "db:migrate": "pnpm --filter @pawsglobal/api db:migrate",
+    "db:seed": "pnpm --filter @pawsglobal/api db:seed"
+  },
+  "devDependencies": {
+    "@pawsglobal/eslint-config": "workspace:*",
+    "@pawsglobal/typescript-config": "workspace:*",
+    "prettier": "^3.2.5",
+    "turbo": "^2.3.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
